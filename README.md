@@ -1,16 +1,97 @@
-# React + Vite
+# Fun Portfolio Template
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+An interactive personal portfolio built with React and Vite, combining software development, creative design, and playful digital experiences.
 
-Currently, two official plugins are available:
+## Overview
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+This portfolio explores the intersection of technology and creativity through an interactive website. Instead of a conventional portfolio layout, it uses a pixel-inspired visual identity and interactive elements to introduce the creator, showcase projects, and provide a way to get in touch.
 
-## React Compiler
+## Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Welcome Section** – An interactive introduction with a distinctive visual identity.
+- **Dragon Game** – A playful game-inspired experience that guides visitors through the portfolio.
+- **About Section** – An introduction to the creator, interests, and skills.
+- **Project Collection** – A showcase of selected development and creative projects.
+- **Contact Section** – A dedicated space for visitors to get in touch.
+- **Pixel-inspired Design** – Custom typography, visual details, and interactive animations.
 
-## Expanding the Oxlint configuration
+## Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+- React
+- JavaScript
+- Vite
+- HTML5
+- CSS3
+- Git and GitHub
+
+## Getting Started
+
+### Prerequisites
+
+Make sure you have Node.js and npm installed.
+
+### Installation
+
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/harindiham/fun-portfolio-template.git
+   ```
+
+2. Navigate into the project directory:
+
+   ```bash
+   cd snake-portfolio
+   ```
+
+3. Install dependencies:
+
+   ```bash
+   npm install
+   ```
+
+4. Start the development server:
+
+   ```bash
+   npm run dev
+   ```
+
+5. Open the local URL provided by Vite in your browser.
+
+## Project Structure
+
+```text
+snake-portfolio/
+├── public/
+├── src/
+│   ├── assets/
+│   ├── components/
+│   ├── App.jsx
+│   ├── App.css
+│   └── main.jsx
+├── index.html
+├── package.json
+└── vite.config.js
+```
+
+## Running the Production Build
+
+To build the project for production:
+
+```bash
+npm run build
+```
+
+To preview the production build:
+
+```bash
+npm run preview
+```
+
+## Author
+
+Created as a personal creative development portfolio.
+
+---
+
+*Built with curiosity, creativity, and code.*
